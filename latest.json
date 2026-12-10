@@ -1,5 +1,6 @@
 {
-  "version": "1.0.3",
-  "apkUrl": "https://github.com/nitaydr1409/FITX-Downloads/raw/refs/heads/main/app-release.apk",
-  "sha256": "8c06582d7711664190a06c27fe377121a797a983f928bd32846464b2fcc0bbf6"
+  "version": "1.0.4",
+  "apkUrl": "https://github.com/nitaydr1409/FITX-Downloads/raw/refs/heads/main/fitx-android-latest-debug.apk",
+  "sha256": "28c754be30818532be6cb17932dcfcaa48347fabeab563d10d039667e3b12e13",
+  "channel": "working-debug"
 }
