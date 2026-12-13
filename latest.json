@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "apkUrl": "https://github.com/nitaydr1409/FITX-Downloads/raw/refs/heads/main/app-release.apk",
-  "sha256": "dc9c1bc32a38896a7cfa73301240a41a21f047f1405e50f9b32113338ae9072e",
+  "sha256": "9D67624207CB8D9A2FE7DE3120242DD13205FDB85AA38FC8E0F96380489335B6",
   "channel": "signed-release"
 }
