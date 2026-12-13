@@ -6,9 +6,9 @@
 
 ## Android
 
-[הורדת FITX 1.0.3 — גרסה רשמית חתומה](https://github.com/nitaydr1409/FITX-Downloads/raw/refs/heads/main/app-release.apk)
+[הורדת FITX 1.0.5 — גרסה רשמית חתומה](https://github.com/nitaydr1409/FITX-Downloads/raw/refs/heads/main/app-release.apk)
 
-גרסה רשמית חתומה במפתח FITX הקבוע. עדכונים עתידיים ייחתמו באותו מפתח.
+גרסה 1.0.5 רשמית וחתומה במפתח FITX הקבוע. עדכונים עתידיים ייחתמו באותו מפתח.
 
 ## iPhone
 
